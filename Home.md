@@ -1,1 +1,1 @@
-# # Image Metadata Extraction and Feature Extraction
+# Image Metadata Extraction and Feature Extraction
