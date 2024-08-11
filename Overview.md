@@ -1,0 +1,1 @@
+This repository contains a Python script that extracts metadata and features from images in a specified folder. The script uses OpenCV for face detection and feature extraction, and exifread for metadata extraction.
